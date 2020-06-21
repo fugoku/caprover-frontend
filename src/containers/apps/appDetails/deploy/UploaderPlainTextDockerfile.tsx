@@ -1,7 +1,7 @@
 import { ICaptainDefinition } from '../../../../models/ICaptainDefinition'
-import UploaderPlainTextCaptainDefinition from './UploaderPlainTextCaptainDefinition'
+import UploaderPlainTextBase from './UploaderPlainTextBase'
 
-export default class UploaderPlainTextDockerfile extends UploaderPlainTextCaptainDefinition {
+export default class UploaderPlainTextDockerfile extends UploaderPlainTextBase {
     protected getPlaceHolderValue() {
         return `# Derived from official mysql image (our base image)
 FROM mysql:5.7
